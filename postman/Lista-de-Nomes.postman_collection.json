@@ -1,0 +1,102 @@
+{
+  "info": {
+    "name": "Lista de Nomes",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Inserir nome",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Anderson\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/nomes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "nomes"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar nomes",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/nomes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "nomes"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Atualizar nomes iguais",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nomeAtual\": \"Anderson\",\n  \"novoNome\": \"Lucas\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/nomes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "nomes"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Deletar nomes iguais",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost:8080/nomes?nome=Lucas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "nomes"
+          ],
+          "query": [
+            {
+              "key": "nome",
+              "value": "Lucas"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
